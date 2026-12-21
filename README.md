@@ -65,6 +65,7 @@ Alignment evaluation, red-teaming toolkits, synthetic content provenance, and ou
 ### Watermarking & Provenance
 
 - [C2PA Standard (Coalition for Content Provenance and Authenticity)](https://github.com/c2pa-org) — Open technical standard providing cryptographic attribution and origin tracking for digital media.
+- [NeoMundi Evidence Verify](https://github.com/neomundi-io/neomundi-evidence-gateway) — Apache-2.0 command-line tool for independently checking the integrity and signatures of saved AI measurement evidence.
 - [SynthID Integration](https://github.com/google-deepmind) — Technology for watermarking and identifying AI-generated media, audio, and text outputs.
 
 ## Privacy & Federated Governance
