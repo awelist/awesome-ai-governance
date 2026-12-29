@@ -1,29 +1,27 @@
-# Awesome AI Governance [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists)
+# Awesome AI Governance
 
-[![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) 
-[![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) 
-[![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) 
-[![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) 
-[![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
-[![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) 
-[![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
+
+
+[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
+
+## Table of Contents
+
+- [Regulatory Frameworks & Risk Taxonomies](#regulatory-frameworks-risk-taxonomies)
+- [Algorithmic Auditing & Bias Detection](#algorithmic-auditing-bias-detection)
+- [Model Explainability & Interpretability (XAI)](#model-explainability-interpretability-xai)
+- [AI Safety & Watermarking](#ai-safety-watermarking)
+  - [Safety Benchmarks & Guardrails](#safety-benchmarks-guardrails)
+  - [Watermarking & Provenance](#watermarking-provenance)
+- [Privacy & Federated Governance](#privacy-federated-governance)
+- [Related Awesome Lists](#related-awesome-lists)
+- [Contribute](#contribute)
+- [License](#license)
 
 > A curated list of resources for AI governance, algorithmic auditing, AI safety frameworks, bias detection toolkits, model explainability (XAI), compliance monitoring, and ethical AI standards.
 
 AI governance encompasses the frameworks, technical toolkits, policy standards, and operational controls required to ensure artificial intelligence systems are safe, transparent, ethical, and compliant with global regulations. By integrating model explainability engines, algorithmic bias auditors, watermarking standards, and risk assessment methodologies, organizations can mitigate model drift, privacy risks, and automated discrimination. This list is intended for AI compliance officers, ethics researchers, machine learning auditors, policy analysts, and enterprise AI architects.
 
 _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
-
-## Contents
-
-- [Regulatory Frameworks & Risk Taxonomies](#regulatory-frameworks--risk-taxonomies)
-- [Algorithmic Auditing & Bias Detection](#algorithmic-auditing--bias-detection)
-- [Model Explainability & Interpretability (XAI)](#model-explainability--interpretability-xai)
-- [AI Safety & Watermarking](#ai-safety--watermarking)
-  - [Safety Benchmarks & Guardrails](#safety-benchmarks--guardrails)
-  - [Watermarking & Provenance](#watermarking--provenance)
-- [Privacy & Federated Governance](#privacy--federated-governance)
-- [Related Awesome Lists](#related-awesome-lists)
 
 ## Regulatory Frameworks & Risk Taxonomies
 
@@ -90,4 +88,4 @@ Pull requests that do not adhere to the contribution guidelines may be closed.
 
 ## License
 
-[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](http://creativecommons.org/licenses/by-sa/4.0/)
+[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
